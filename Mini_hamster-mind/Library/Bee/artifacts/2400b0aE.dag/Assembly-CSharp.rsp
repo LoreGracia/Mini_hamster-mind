@@ -42,6 +42,7 @@
 -define:PLATFORM_ARCH_64
 -define:UNITY_64
 -define:UNITY_INCLUDE_TESTS
+-define:UNITY_ENABLE_CLOUD_SERVICES_ENGINE_DIAGNOSTICS_MANAGED
 -define:ENABLE_AUDIO
 -define:ENABLE_AUDIO_SCRIPTABLE_PIPELINE
 -define:ENABLE_BURST
@@ -423,9 +424,9 @@
 -r:"/goinfre/lgracia-/Unity-6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XmlDocument.dll"
 -r:"/goinfre/lgracia-/Unity-6000.6.12f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XmlSerializer.dll"
 -r:"/goinfre/lgracia-/Unity-6000.6.12f1/Editor/Data/NetStandard/ref/2.1.0/netstandard.dll"
--r:"/home/lgracia-/goinfre/Mini_hamster-mind/Mini_hamster-mind/Library/PackageCache/com.unity.collections@b093addfda09/Unity.Collections.LowLevel.ILSupport/Unity.Collections.LowLevel.ILSupport.dll"
--r:"/home/lgracia-/goinfre/Mini_hamster-mind/Mini_hamster-mind/Library/PackageCache/com.unity.ext.nunit@508b95ff9afe/net472/unity-custom/nunit.framework.dll"
--r:"/home/lgracia-/goinfre/Mini_hamster-mind/Mini_hamster-mind/Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff/Mono.Cecil.dll"
+-r:"Library/PackageCache/com.unity.collections@b093addfda09/Unity.Collections.LowLevel.ILSupport/Unity.Collections.LowLevel.ILSupport.dll"
+-r:"Library/PackageCache/com.unity.ext.nunit@508b95ff9afe/net472/unity-custom/nunit.framework.dll"
+-r:"Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff/Mono.Cecil.dll"
 -r:"Library/Bee/artifacts/2400b0aE.dag/Unity.Burst.ref.dll"
 -r:"Library/Bee/artifacts/2400b0aE.dag/Unity.Collections.Editor.ref.dll"
 -r:"Library/Bee/artifacts/2400b0aE.dag/Unity.Collections.Tests.CoreCLR.InternalJobNestedPrivate.ref.dll"

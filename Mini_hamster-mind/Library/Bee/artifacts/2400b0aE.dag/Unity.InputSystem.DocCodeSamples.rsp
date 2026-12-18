@@ -42,6 +42,7 @@
 -define:PLATFORM_ARCH_64
 -define:UNITY_64
 -define:UNITY_INCLUDE_TESTS
+-define:UNITY_ENABLE_CLOUD_SERVICES_ENGINE_DIAGNOSTICS_MANAGED
 -define:ENABLE_AUDIO
 -define:ENABLE_AUDIO_SCRIPTABLE_PIPELINE
 -define:ENABLE_BURST
@@ -431,7 +432,7 @@
 -r:"/goinfre/lgracia-/Unity-6000.6.12f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.Xml.dll"
 -r:"/goinfre/lgracia-/Unity-6000.6.12f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.dll"
 -r:"/goinfre/lgracia-/Unity-6000.6.12f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/mscorlib.dll"
--r:"/home/lgracia-/goinfre/Mini_hamster-mind/Mini_hamster-mind/Library/PackageCache/com.unity.ext.nunit@508b95ff9afe/net472/unity-custom/nunit.framework.dll"
+-r:"Library/PackageCache/com.unity.ext.nunit@508b95ff9afe/net472/unity-custom/nunit.framework.dll"
 -r:"Library/Bee/artifacts/2400b0aE.dag/Unity.InputSystem.ref.dll"
 -r:"Library/Bee/artifacts/2400b0aE.dag/UnityEditor.TestRunner.ref.dll"
 -r:"Library/Bee/artifacts/2400b0aE.dag/UnityEditor.UI.ref.dll"
@@ -444,9 +445,9 @@
 -analyzer:"/goinfre/lgracia-/Unity-6000.6.12f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll"
 -analyzer:"/goinfre/lgracia-/Unity-6000.6.12f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 -analyzer:"/goinfre/lgracia-/Unity-6000.6.12f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll"
-"/home/lgracia-/goinfre/Mini_hamster-mind/Mini_hamster-mind/Library/PackageCache/com.unity.inputsystem@2436e68c60c4/DocCodeSamples.Tests/GamepadExample.cs"
-"/home/lgracia-/goinfre/Mini_hamster-mind/Mini_hamster-mind/Library/PackageCache/com.unity.inputsystem@2436e68c60c4/DocCodeSamples.Tests/GamepadHapticsExample.cs"
-"/home/lgracia-/goinfre/Mini_hamster-mind/Mini_hamster-mind/Library/PackageCache/com.unity.inputsystem@2436e68c60c4/DocCodeSamples.Tests/InputSystemUIInputModuleAssignActionsExample.cs"
+"Library/PackageCache/com.unity.inputsystem@2436e68c60c4/DocCodeSamples.Tests/GamepadExample.cs"
+"Library/PackageCache/com.unity.inputsystem@2436e68c60c4/DocCodeSamples.Tests/GamepadHapticsExample.cs"
+"Library/PackageCache/com.unity.inputsystem@2436e68c60c4/DocCodeSamples.Tests/InputSystemUIInputModuleAssignActionsExample.cs"
 -langversion:9.0
 /deterministic
 /optimize+
